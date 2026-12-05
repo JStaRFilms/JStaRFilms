@@ -1,18 +1,18 @@
 # Activity snapshot
 
-Window: **2026-04-16 through 2026-10-14**, complete UTC days.
-Collected: 2026-10-15T16:25:24.601039+00:00.
+Window: **2026-06-06 through 2026-12-04**, complete UTC days.
+Collected: 2026-12-05T19:06:22.047596+00:00.
 
-**1,143** unique non-merge commits · **127** active days · **288** commits in selected studio repositories.
+**1,032** unique non-merge commits · **102** active days · **232** commits in selected studio repositories.
 
 | Repository | Authored commits | Default branch |
 |---|---:|---|
-| [Takomi suite](https://github.com/J-StaR-Films-Studios/VibeCode-Protocol-Suite) | 270 | `main` |
-| [Takomi Code](https://github.com/JStaRFilms/Takomi-Code) | 116 | `Takomi-Code` |
-| [Melo](https://github.com/JStaRFilms/Melo_School_Management_System) | 657 | `master` |
+| [Takomi suite](https://github.com/J-StaR-Films-Studios/VibeCode-Protocol-Suite) | 216 | `main` |
+| [Takomi Code](https://github.com/JStaRFilms/Takomi-Code) | 130 | `Takomi-Code` |
+| [Melo](https://github.com/JStaRFilms/Melo_School_Management_System) | 595 | `master` |
 | [JStar Study](https://github.com/JStaRFilms/adaptive-study-game) | 13 | `main` |
-| [Koe](https://github.com/JStaRFilms/Koe) | 46 | `master` |
-| [CreativeOS](https://github.com/J-StaR-Films-Studios/CreativeOS) | 18 | `main` |
+| [Koe](https://github.com/JStaRFilms/Koe) | 39 | `master` |
+| [CreativeOS](https://github.com/J-StaR-Films-Studios/CreativeOS) | 16 | `main` |
 | [Cube Trainer](https://github.com/JStaRFilms/rubiks-cube-trainer) | 23 | `main` |
 | [NamiStack](https://github.com/JStaRFilms/namistack) | 0 | `master` |
 
