@@ -15,7 +15,7 @@ The header uses the supplied J StaR Films logo in white for the dark theme and b
 
 ## Refresh the activity snapshot
 
-The graph is a dated snapshot. Weekly automation is not enabled.
+GitHub Actions refreshes the snapshot every Monday at 06:17 UTC using the workflow on the default branch. GitHub may delay scheduled runs or disable them after 60 days without repository activity.
 
 For a manual refresh, open this repository's **Actions** tab, select **Refresh public activity**, then choose **Run workflow**. The workflow fetches public data and commits updated activity assets, data, and ACTIVITY.md to the default branch.
 

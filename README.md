@@ -83,7 +83,7 @@ My attributed, non-merge commits on those projects' default branches. This is a 
 
 GitHub must attribute each counted commit to `JStaRFilms`. Dates use the commit's committer timestamp in UTC. Private repositories and other people's commits aren't counted. Shared commit SHAs count once in the overall total.
 
-The snapshot can be refreshed manually. The printed dates show exactly which period you're looking at. [Refresh instructions](MAINTENANCE.md).
+The snapshot refreshes weekly. The printed dates show which period you're looking at. [Manual refresh instructions](MAINTENANCE.md).
 
 </details>
 

@@ -28,4 +28,4 @@ This is **not** GitHub’s contribution calendar or a productivity score. It exc
 
 Source: [GitHub REST commits API](https://docs.github.com/en/rest/commits/commits#list-commits). Audit input: [data/activity.json](data/activity.json), containing public SHAs, dates, repo names and captured heads. No emails, commit messages, tokens or private data are exported.
 
-Run `python scripts/activity.py` to fetch the last 182 complete UTC days and rebuild the SVGs and this table. Run `python scripts/activity.py --offline` to reproduce the visual assets from the saved snapshot. `.github/workflows/activity.yml` supports manual refresh through GitHub Actions. No weekly schedule is enabled. See MAINTENANCE.md for permissions, failures and publishing.
+Run `python scripts/activity.py` to fetch the last 182 complete UTC days and rebuild the SVGs and this table. Run `python scripts/activity.py --offline` to reproduce the visual assets from the saved snapshot. `.github/workflows/activity.yml` refreshes the snapshot weekly and supports manual runs. See [MAINTENANCE.md](MAINTENANCE.md) for the schedule and manual refresh instructions.
