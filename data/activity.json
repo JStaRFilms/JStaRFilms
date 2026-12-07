@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "login": "JStaRFilms",
-  "start": "2026-06-06",
-  "end_exclusive": "2026-12-05",
-  "generated_at": "2026-12-05T19:06:22.047596+00:00",
+  "start": "2026-06-08",
+  "end_exclusive": "2026-12-07",
+  "generated_at": "2026-12-07T19:41:26.929218+00:00",
   "repositories": [
     {
       "label": "Takomi suite",
       "repository": "J-StaR-Films-Studios/VibeCode-Protocol-Suite",
       "branch": "main",
-      "head": "e760b6742d4ed49d1a7259dec8463cb56cc1ab0b",
+      "head": "864cd0125735549d071c0f1a234f997678a31135",
       "company": true,
       "commits": [
         "00c07ee93d0fbcbcd4198e7282a463468cd0833e",
@@ -35,8 +35,6 @@
         "1cb06f105ae5bd63c7890c6f513147b838534439",
         "1ce664880b472aa21f565dd3301c187ffefcead3",
         "1cfe1ee27e07c56ad0a8a86a2432b2bb16ab4ff6",
-        "1fcfeac3827bd2d66023370af6c9b52f7a349736",
-        "1fff0d4deff9d64185a38ab9f528d2fb22fc4901",
         "219eb0dabb9f1a33c5b7615b86d4a8ac037c3750",
         "22670e052fee789bc4c427d8761c3ffe42ea3b5a",
         "2273476e5327f3bb195fd2252f51fee8992b19f8",
@@ -44,7 +42,6 @@
         "2448f819466e3d86bf94f36d06a14ed52f1a4f6a",
         "247689b60bf21fef7ca371f73050bd75a5efe326",
         "248c4e2f5b132136476c97928a2ac36fe515e771",
-        "24aec2372ab6b9a196d258eaa2be62ad5771b11e",
         "2667d8a44ecff60e6ab4f91d6514877203d667ac",
         "268c352ffb333fdb9285007165c3d7f353d5e64e",
         "282e5aed69abececeb600f3617f2983a889462b0",
@@ -88,11 +85,9 @@
         "5714c0fe14dd5cc96b59a81dfc4148a731add191",
         "577f46d8af229bfd864c6088fa89b3455bd4cd81",
         "58b8c7b6c539498f271eabad3724e08450c28062",
-        "5964756271adafc01cadfa0ba3f6ef189ddbd18a",
         "5f7a2c6afb62b135fe38ca8b1e2ab9b622e398d6",
         "5fda3c082f307746c29c4061a586169193879618",
         "612bcb31612a20991b5009a9e3db42cd057b1915",
-        "6168e5d36e5a0969b9ce9af2caa6b7219684c3c9",
         "63ad824dc9bed7cb7533d2cfbb0f15cc441dfd74",
         "63ded564f06a3192f8cda287ac431765b2f12cdc",
         "66a5ab24db8c4e26845b61139fd4cd3de5d6f904",
@@ -120,9 +115,9 @@
         "82fb22983583449bbeb23dbaa5472c803174510f",
         "835012b534ec734ff0f7baee3ac24d85474faf8e",
         "8522f19189feb61234a5685148ebec534f696909",
+        "864cd0125735549d071c0f1a234f997678a31135",
         "874b58f9e6f6ce661cd262e012d05258f94f64d7",
         "876616f37f0431f07ab466087e0c0a997c39c62a",
-        "887b1b8ec9f4b39acadd0e9bfbb4d3efa9d0e470",
         "88a404173be9ab85e11a990d4455fe5dd75f48c9",
         "88b56fe15124ccbfa02eefca8dc367df68a77bd7",
         "88eb6088e7067f6dbf78170568307635b28316cd",
@@ -130,10 +125,8 @@
         "8d3ee1825497c5ebc00a254d7cf5f45dff78562f",
         "8eedabc1e58f39ed518fedcf74b831f414af1310",
         "8f578490cf4a17e19bfaf909893b577bb8c1c11c",
-        "8fb28a8bd5aec6aba2362ed3c6be1290f993a267",
         "9054ac1a1ef1a7d1ffefaeccffafb6131412b71b",
         "90b7e1d96f426bc250c264db22978d238b10c760",
-        "910791c9df884664000dc497ddcca39afefb3249",
         "92b89a486e8957012bf097f72681c9025f202ea8",
         "92e276006e376e699fce3e4bc57677e1a1e0ce55",
         "95f4ca158b103e1c4234eac38d6ecc0406c99bd4",
@@ -234,13 +227,14 @@
       "label": "Takomi Code",
       "repository": "JStaRFilms/Takomi-Code",
       "branch": "Takomi-Code",
-      "head": "6db36abcfae65703a8d06e217841743f93cc7195",
+      "head": "0af31f5afd051bc3c2c0c8d55511131f6f773e67",
       "company": false,
       "commits": [
         "067d98960aefd2f9e849bc48aac56226a5560b49",
         "06d3fb654aec4767718a9a2cb3b7578157c94deb",
         "07626ab4311625aea5f12e8b1c00afa1496f32ee",
         "08994df0ff0129aae5b501522591e5c58252a46d",
+        "0af31f5afd051bc3c2c0c8d55511131f6f773e67",
         "0d705badbc5ce988cf24f7f61103f6caaab8a2da",
         "0d76c6f9be789e1ac9ad26dcaeefc983998b2fba",
         "1330d1fa142fc72910ad514d11a78171c3405fac",
@@ -273,6 +267,7 @@
         "349d87912501b6709df34884b490b960f0ca2c41",
         "38a6f0f21b3787d7e93e15e6a34dfcef59fd0ce1",
         "39305072020e24cf6761ca656f93cc31301816b1",
+        "39acc4c35e00754bc7c942e0759765b8e84c2d89",
         "3dc212807be8c09cb4b3d326ab488db86be8562a",
         "450a2e840083239e8c4e99bf103c0b5201ddf4d7",
         "4696696fc2bcf4860cffe943ac911c805d6d94ab",
@@ -288,6 +283,7 @@
         "640463dfb7bb7551b1864c62e3108a3a957e1123",
         "64404ebc6121358945462cb803c010f9198fa072",
         "68b0b82ae97f8e5edc5e23264ebdc7456951d41c",
+        "6db36abcfae65703a8d06e217841743f93cc7195",
         "6e4c368aa8c23130099102ffbb92d9a961f2ae36",
         "6e759a64db15bd3afefa86c813aa41e320850a32",
         "6ed50f48ee33b49860dc0e838ff0c2f4b0413147",
@@ -295,6 +291,7 @@
         "758b9b1ce93a76c1a9866f798d6f475cd1e02048",
         "759d14ca6e8a2a1ddaf05586fa14814dd13af4dc",
         "767c840e5a6047c39cb82b72e0c9c467f5ae7d26",
+        "77b4d686d8f8aa293eb65669dc15d76b47655602",
         "7876cef451a19af00cc8ee3c9a3bdb73d898612d",
         "79b75f88bbc9ab5ecce6eecbb3ec316c29af16fd",
         "7c9bcf8a21ae1bedea999809e6fd70a8522d4e84",
@@ -335,8 +332,10 @@
         "c405e152dc25e5d036cbedba907174f0aa593000",
         "c4ce5206aa0ee56863331d1ee14605518078b7bb",
         "c54be0c2fc83c09dc6d6dde48ef211e2a508135f",
+        "c607d8102cf6079f2a9de636b720b6332cf0e6fa",
         "c8dd830b2829873e5612e96bc16b9cfdb8d27e23",
         "c9cdc82f9d645336bdcd480fac984e5e663bc3ea",
+        "ca11319d8796138d4ebfde96c31a2d350fd5fc16",
         "cbbbee36c5ce7793cf7da80b468d41219955c8bc",
         "d1462c8b397fa6f9040f3e96e08ae089aa444418",
         "d8a40c65fe1c2f4be19a20e09328b68fee058a2d",
@@ -658,7 +657,6 @@
         "795b01692c81467c6db119c98c7d4c800f60b81f",
         "79a25596dbd879ad74f351abe10615077b38bc56",
         "79ff5c072348f0f41d32ba17987e38b2f56f870c",
-        "7a0c56e7c27065e9613b0b9b70c5ae662071a875",
         "7c085120e06a8b41c46ede312af7d542b0281551",
         "7c6f895a33f8c2e19614dfed525a46d93ee8169b",
         "7ca2b837f378dab64f39fbe3a8166d213131eb70",
@@ -1002,43 +1000,14 @@
       "head": "19541ecbd4c9b1c6f5163cb57f8625f1ad59bc04",
       "company": false,
       "commits": [
-        "04feffaf353454c619a52c2cf1793307d4fa8fdd",
-        "0fe363c931ea2f785a54ec6c455e75fb7e640634",
         "19541ecbd4c9b1c6f5163cb57f8625f1ad59bc04",
         "2d87a52c7c48050293cda4678717de7b877fcce1",
-        "31b62977f29cb422b796412945ff4f2509b66ef6",
         "32ce5fb87367fd1fcee61dd7888dcb9073dfd76a",
-        "338d6ce80e8901995b81d944b29fb8d96eed2d06",
-        "35b85c71317a6b1564d5c403913bf7194f2dbe5a",
-        "3896d105744f4b41ec8338a34a61a3640159f2a3",
-        "4643be90633cbb0ce6bb0c2107175dcbab5db96b",
-        "484f5cd4bcb1f35ebe11d5618be9ace2a8dbd1c7",
-        "5c46d18075cfec3f975f1d104fcfb56504f48bf3",
-        "5eba1b8b612f70287bd8ae9bb5057313060a193d",
         "6a0ccba85a9df38aedbcefc7aa6d50ecdd465e51",
-        "6f0459c1c4dc8ea24ca18ca4721620878342756a",
-        "74d5a2d71f810ffb44705b5836d946edf77271a9",
-        "752f62182aeb31f593aaec4860e336bbe411cdfd",
-        "805e9043752ddbfe2322fde475ff5f943bd94ae9",
-        "9740583b9b7a8a5f14ca8db90f0af263e41ddd07",
         "ab2db7810fd5c9a4684c61bfa936b8772ff0b8d5",
-        "adc3bd885e0b7dc2f11e71739227275978a57a27",
-        "b2005e97adc119d128bd1c900a72d0eb41157063",
         "b52f3668ab68c05c0032a840e66274393bc43e77",
-        "b5805d8c7cec8bc4f97eb7d8be9c5ef4e4516aa3",
-        "c3bc9697a077dce7e7cc39b94177785fcbbe1b5d",
         "c632cf7b55e752f9dfc580c7e7b2d1cce038493f",
-        "d2276c236271e6b88ee35dafeaa6b5d390effd4c",
-        "d2af84a0cd5c08e7fed05a2bfc7e41ee34b09c4e",
-        "d3ceef525b5d85fd0b6537db6501873f35f8dfd3",
-        "d43b2b063fda856d2e9a6288bd6b3d463263a8b8",
-        "d4a1a30f9c94150ebb17de8408d7411e5deb99c0",
-        "d90cdca3cecc50f9c0ed3fe1e71880314503a8fb",
-        "d9c8fb908db4f7a4e14945e90e9ec1945b35b4a0",
-        "da08c347044fd80223e7ab972bdf44932032a6cd",
-        "dbe137dca3ad51a59c8f871b4f371526f96002a8",
         "de42298e43b683be427677b965797241093aa86a",
-        "e69b40c6fdc546ef07960173520ab98f64e3b694",
         "eaea01beda20cdd2ffd9a766601b4487f4ea9bd2",
         "f5b757018a1edc9143482bb00597b42ad54c060e"
       ]
@@ -1110,272 +1079,6 @@
     }
   ],
   "commits": [
-    {
-      "sha": "04feffaf353454c619a52c2cf1793307d4fa8fdd",
-      "date": "2026-06-06",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
-    {
-      "sha": "1fff0d4deff9d64185a38ab9f528d2fb22fc4901",
-      "date": "2026-06-06",
-      "repositories": [
-        "J-StaR-Films-Studios/VibeCode-Protocol-Suite"
-      ]
-    },
-    {
-      "sha": "24aec2372ab6b9a196d258eaa2be62ad5771b11e",
-      "date": "2026-06-06",
-      "repositories": [
-        "J-StaR-Films-Studios/VibeCode-Protocol-Suite"
-      ]
-    },
-    {
-      "sha": "31b62977f29cb422b796412945ff4f2509b66ef6",
-      "date": "2026-06-06",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
-    {
-      "sha": "338d6ce80e8901995b81d944b29fb8d96eed2d06",
-      "date": "2026-06-06",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
-    {
-      "sha": "3896d105744f4b41ec8338a34a61a3640159f2a3",
-      "date": "2026-06-06",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
-    {
-      "sha": "4643be90633cbb0ce6bb0c2107175dcbab5db96b",
-      "date": "2026-06-06",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
-    {
-      "sha": "484f5cd4bcb1f35ebe11d5618be9ace2a8dbd1c7",
-      "date": "2026-06-06",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
-    {
-      "sha": "5964756271adafc01cadfa0ba3f6ef189ddbd18a",
-      "date": "2026-06-06",
-      "repositories": [
-        "J-StaR-Films-Studios/VibeCode-Protocol-Suite"
-      ]
-    },
-    {
-      "sha": "6f0459c1c4dc8ea24ca18ca4721620878342756a",
-      "date": "2026-06-06",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
-    {
-      "sha": "74d5a2d71f810ffb44705b5836d946edf77271a9",
-      "date": "2026-06-06",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
-    {
-      "sha": "7a0c56e7c27065e9613b0b9b70c5ae662071a875",
-      "date": "2026-06-06",
-      "repositories": [
-        "JStaRFilms/Melo_School_Management_System"
-      ]
-    },
-    {
-      "sha": "8fb28a8bd5aec6aba2362ed3c6be1290f993a267",
-      "date": "2026-06-06",
-      "repositories": [
-        "J-StaR-Films-Studios/VibeCode-Protocol-Suite"
-      ]
-    },
-    {
-      "sha": "910791c9df884664000dc497ddcca39afefb3249",
-      "date": "2026-06-06",
-      "repositories": [
-        "J-StaR-Films-Studios/VibeCode-Protocol-Suite"
-      ]
-    },
-    {
-      "sha": "adc3bd885e0b7dc2f11e71739227275978a57a27",
-      "date": "2026-06-06",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
-    {
-      "sha": "b5805d8c7cec8bc4f97eb7d8be9c5ef4e4516aa3",
-      "date": "2026-06-06",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
-    {
-      "sha": "d2276c236271e6b88ee35dafeaa6b5d390effd4c",
-      "date": "2026-06-06",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
-    {
-      "sha": "d2af84a0cd5c08e7fed05a2bfc7e41ee34b09c4e",
-      "date": "2026-06-06",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
-    {
-      "sha": "d43b2b063fda856d2e9a6288bd6b3d463263a8b8",
-      "date": "2026-06-06",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
-    {
-      "sha": "d90cdca3cecc50f9c0ed3fe1e71880314503a8fb",
-      "date": "2026-06-06",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
-    {
-      "sha": "d9c8fb908db4f7a4e14945e90e9ec1945b35b4a0",
-      "date": "2026-06-06",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
-    {
-      "sha": "dbe137dca3ad51a59c8f871b4f371526f96002a8",
-      "date": "2026-06-06",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
-    {
-      "sha": "e69b40c6fdc546ef07960173520ab98f64e3b694",
-      "date": "2026-06-06",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
-    {
-      "sha": "0fe363c931ea2f785a54ec6c455e75fb7e640634",
-      "date": "2026-06-07",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
-    {
-      "sha": "1fcfeac3827bd2d66023370af6c9b52f7a349736",
-      "date": "2026-06-07",
-      "repositories": [
-        "J-StaR-Films-Studios/VibeCode-Protocol-Suite"
-      ]
-    },
-    {
-      "sha": "35b85c71317a6b1564d5c403913bf7194f2dbe5a",
-      "date": "2026-06-07",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
-    {
-      "sha": "5c46d18075cfec3f975f1d104fcfb56504f48bf3",
-      "date": "2026-06-07",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
-    {
-      "sha": "5eba1b8b612f70287bd8ae9bb5057313060a193d",
-      "date": "2026-06-07",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
-    {
-      "sha": "6168e5d36e5a0969b9ce9af2caa6b7219684c3c9",
-      "date": "2026-06-07",
-      "repositories": [
-        "J-StaR-Films-Studios/VibeCode-Protocol-Suite"
-      ]
-    },
-    {
-      "sha": "752f62182aeb31f593aaec4860e336bbe411cdfd",
-      "date": "2026-06-07",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
-    {
-      "sha": "805e9043752ddbfe2322fde475ff5f943bd94ae9",
-      "date": "2026-06-07",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
-    {
-      "sha": "887b1b8ec9f4b39acadd0e9bfbb4d3efa9d0e470",
-      "date": "2026-06-07",
-      "repositories": [
-        "J-StaR-Films-Studios/VibeCode-Protocol-Suite"
-      ]
-    },
-    {
-      "sha": "9740583b9b7a8a5f14ca8db90f0af263e41ddd07",
-      "date": "2026-06-07",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
-    {
-      "sha": "b2005e97adc119d128bd1c900a72d0eb41157063",
-      "date": "2026-06-07",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
-    {
-      "sha": "c3bc9697a077dce7e7cc39b94177785fcbbe1b5d",
-      "date": "2026-06-07",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
-    {
-      "sha": "d3ceef525b5d85fd0b6537db6501873f35f8dfd3",
-      "date": "2026-06-07",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
-    {
-      "sha": "d4a1a30f9c94150ebb17de8408d7411e5deb99c0",
-      "date": "2026-06-07",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
-    {
-      "sha": "da08c347044fd80223e7ab972bdf44932032a6cd",
-      "date": "2026-06-07",
-      "repositories": [
-        "JStaRFilms/Koe"
-      ]
-    },
     {
       "sha": "2d87a52c7c48050293cda4678717de7b877fcce1",
       "date": "2026-06-08",
@@ -8332,6 +8035,55 @@
       "date": "2026-12-04",
       "repositories": [
         "JStaRFilms/Melo_School_Management_System"
+      ]
+    },
+    {
+      "sha": "6db36abcfae65703a8d06e217841743f93cc7195",
+      "date": "2026-12-05",
+      "repositories": [
+        "JStaRFilms/Takomi-Code"
+      ]
+    },
+    {
+      "sha": "ca11319d8796138d4ebfde96c31a2d350fd5fc16",
+      "date": "2026-12-05",
+      "repositories": [
+        "JStaRFilms/Takomi-Code"
+      ]
+    },
+    {
+      "sha": "0af31f5afd051bc3c2c0c8d55511131f6f773e67",
+      "date": "2026-12-06",
+      "repositories": [
+        "JStaRFilms/Takomi-Code"
+      ]
+    },
+    {
+      "sha": "39acc4c35e00754bc7c942e0759765b8e84c2d89",
+      "date": "2026-12-06",
+      "repositories": [
+        "JStaRFilms/Takomi-Code"
+      ]
+    },
+    {
+      "sha": "77b4d686d8f8aa293eb65669dc15d76b47655602",
+      "date": "2026-12-06",
+      "repositories": [
+        "JStaRFilms/Takomi-Code"
+      ]
+    },
+    {
+      "sha": "864cd0125735549d071c0f1a234f997678a31135",
+      "date": "2026-12-06",
+      "repositories": [
+        "J-StaR-Films-Studios/VibeCode-Protocol-Suite"
+      ]
+    },
+    {
+      "sha": "c607d8102cf6079f2a9de636b720b6332cf0e6fa",
+      "date": "2026-12-06",
+      "repositories": [
+        "JStaRFilms/Takomi-Code"
       ]
     }
   ]
